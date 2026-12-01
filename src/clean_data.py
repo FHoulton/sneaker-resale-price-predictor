@@ -24,7 +24,7 @@ def money(col: str) -> pl.Expr:
 
 def clean(raw_path: str) -> pl.DataFrame:
     df = pl.read_csv(raw_path, infer_schema_length=0)  # read everything as text first
-    df = df.rename({c: c.strip() for c in df.columns})
+    df = df.rename({c: c.strip().lstrip("\ufeff") for c in df.columns})  # strip spaces and BOM
 
     df = df.with_columns(
         money("Sale Price"),
