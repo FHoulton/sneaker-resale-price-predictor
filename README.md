@@ -60,8 +60,8 @@ _Fill in after training: MAE, RMSE and R² are printed by `train_model.py` and s
 
 ## Team
 
-- _Name 1_: data cleaning, model training, GitHub repo and README
-- _Name 2_: Streamlit app screens and charts, slides, video
+- Immanuel: data cleaning, model training, GitHub repo and README
+- Foster: Streamlit app screens and charts, slides, video
 
 ## Documentation
 
