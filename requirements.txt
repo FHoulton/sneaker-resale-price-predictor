@@ -1,0 +1,6 @@
+polars
+pandas
+pyarrow
+scikit-learn
+joblib
+streamlit
