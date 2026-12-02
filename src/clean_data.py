@@ -41,9 +41,7 @@ def clean(raw_path: str) -> pl.DataFrame:
 
     # Drop rows with missing values and obviously bad records.
     df = df.drop_nulls().filter(
-        (pl.col("Sale Price") > 0)
-        & (pl.col("Retail Price") > 0)
-        & (pl.col("days_since_release") >= -30)
+        (pl.col("Sale Price") > 0) & (pl.col("Retail Price") > 0)
     )
 
     return df.rename(
