@@ -54,9 +54,6 @@ python src/train_model.py data/clean.parquet models/model.joblib
 streamlit run app/streamlit_app.py
 ```
 
-## Results
-
-_Fill in after training: MAE, RMSE and R² are printed by `train_model.py` and saved to `models/model_metrics.json`._
 
 ## Team
 
