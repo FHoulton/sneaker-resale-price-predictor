@@ -54,6 +54,7 @@ python src/train_model.py data/clean.parquet models/model.joblib
 streamlit run app/streamlit_app.py
 ```
 
+<img width="1747" height="767" alt="image" src="https://github.com/user-attachments/assets/d93437a6-6235-4fcd-9c0f-292609d35667" />
 
 ## Team
 
