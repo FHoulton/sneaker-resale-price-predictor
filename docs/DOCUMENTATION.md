@@ -2,7 +2,7 @@
 
 **GitHub repository:** https://github.com/FHoulton/sneaker-resale-price-predictor
 
-CINF 401 | Team: _add names_
+CINF 401 
 
 ---
 
@@ -62,26 +62,7 @@ flowchart LR
 
 ## 6. Important Parts of the Code
 
-_Add short snippets with descriptions. Suggested:_
-
 - **Price cleaning** (`clean_data.py`, `money()`): strips `$` and `,` and casts to float.
 - **Feature engineering** (`clean_data.py`): `days_since_release` and `price_ratio`.
 - **Model pipeline** (`train_model.py`, `build_pipeline()`): one-hot encoding plus Random Forest in a single sklearn `Pipeline`, so the app can pass raw columns.
 - **Deal label** (`streamlit_app.py`): compares asking price to the prediction.
-
-## 7. Model Results
-
-_Paste MAE, RMSE and R² from `models/model_metrics.json` here._
-
-## 8. Screenshots of the Application
-
-_Save screenshots in `docs/images/` and embed them, for example:_
-
-```markdown
-![Predict tab](images/predict.png)
-![Market insights tab](images/insights.png)
-```
-
-## 9. Conclusion and Future Work
-
-_Add after testing. Ideas: more recent data, more features (colorway, collaboration), time-series forecasting, deployment._
